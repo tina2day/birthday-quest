@@ -1,0 +1,26 @@
+.moon-legend{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.moon-legend>div{border:1px solid #e8d7e5;border-radius:12px;padding:12px;background:#faf0f7}
+.moon-legend>div:first-child{background:#edf5ed;border-color:#d6e5d6}
+.moon-legend strong{font-size:13px;color:#76536f;display:block;margin-bottom:8px}
+.moon-legend>div>div{display:flex;flex-wrap:wrap;gap:6px 12px}
+.moon-legend span{font-size:12px;line-height:1.6}
+.moon-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;color:#8e6285;font-size:12px;margin:12px 0}
+.moon-stats span{background:#f6ebf4;border-radius:10px;padding:9px 4px}
+.moon-stats b{display:block;color:#64466c;font-size:24px;margin-top:3px;font-variant-numeric:tabular-nums}
+.moon-timer{height:5px;border-radius:12px;background:#eadfed;overflow:hidden}
+.moon-timer>div{height:100%;background:#c78db3;transition:width .25s ease}
+.moon-arena{height:clamp(340px,56vw,460px);background:radial-gradient(ellipse at 12% 100%,#e0a9c1aa,transparent 58%),radial-gradient(ellipse at 90% 80%,#a78bdcaa,transparent 60%),linear-gradient(155deg,#30234c,#72528e);isolation:isolate;touch-action:manipulation}
+.moon-arena .moon,.moon-arena .sky-dot{pointer-events:none}
+.moon-falling{position:absolute;z-index:2;display:grid;place-items:center;transform:translate(-50%,-50%);width:54px;height:54px;border:1px solid #ffffff50;border-radius:50%;background:#ffffff19;box-shadow:0 0 15px #f4c8eb30;font-size:30px;line-height:1;padding:0;transition:top .1s linear;touch-action:manipulation}
+.moon-falling:hover,.moon-falling:focus-visible{background:#ffffff45;box-shadow:0 0 20px #fff5}
+.moon-falling.bad{border-color:#f7b3be55;background:#e997ad19}
+.moon-feedback{text-align:center;color:#9e6382;font-size:14px;min-height:44px}
+.moon-result{padding:20px;border:1px solid #e6d1e4;border-radius:16px;background:linear-gradient(140deg,#f9edf4,#eee7fa)}
+.moon-result h2{margin:8px 0 16px}
+.moon-prediction{display:flex;align-items:center;gap:12px;padding:12px;margin:8px 0;background:#fff9fc;border-radius:10px}
+.moon-prediction>span{font-size:30px;flex-shrink:0}
+.moon-prediction strong{font-size:14px;color:#9b587b}
+.moon-prediction p{font-size:13px;line-height:1.5;margin-top:4px}
+.moon-result>.muted{margin:14px 0}
+.moon-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+@media(max-width:600px){.moon-legend{gap:7px}.moon-legend>div{padding:9px}.moon-legend span{font-size:11px}.moon-falling{width:46px;height:46px;font-size:26px}.moon-actions .button{flex:1;min-width:140px}.moon-result{padding:14px}}
